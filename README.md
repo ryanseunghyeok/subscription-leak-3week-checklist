@@ -25,6 +25,7 @@ If the renewal falls inside the notice window, a three-week test is impossible. 
 3. **Annual blind spots** — one lump-sum charge, a short notice period
 4. **Plan creep** — the tier above the one you use
 5. **Renewal clustering** — many renewals in the same 30 days
+
 The workbook I built around these five patterns is **Subscription Leak & Cashflow Audit OS (2027 Edition)**. You list each recurring charge once; it puts monthly and annual billing on one scale, flags duplicates and low-use services, counts down every renewal date, and shows what you would free up in three scenarios. It ships as Notion CSVs plus an Excel / Google Sheets workbook with live formulas (24 fictional services in the sample), a 3-week cancel-plan workspace and a PDF playbook.
 
 - **Starter $9** — 4 Notion CSVs + 5-page Quick-Start Guide
